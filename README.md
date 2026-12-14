@@ -31,7 +31,7 @@ python .\kurallar.py .\deneme_verileri\veri_1 .\sonuc.json --log .\log.csv
 
 ## Oyunu çalıştırma
 
-UPBGE **0.50** taşınabilir paketini proje klasörünün yanındaki `UPBGE` klasörüne çıkarın veya `UPBGE_DIR` ortam değişkenini UPBGE klasörüne ayarlayın. Ardından proje klasöründeki `Baslat.bat` dosyasına çift tıklayın. Başlatıcı ayrıca bilinen geçici kurulum klasörünü ve `PATH` konumlarını kontrol eder. `blenderplayer.exe` varsa oyun doğrudan açılır; yoksa sahne Blender'da açılır ve oyun penceresi için `P` tuşuna basılır. UPBGE indirme bağlantısı: <https://github.com/UPBGE/upbge/releases/tag/v0.50>.
+Proje klasöründeki `Baslat.bat` dosyasına çift tıklayın. UPBGE 0.50 bulunamazsa başlatıcı, resmi Windows paketini (yaklaşık 280 MB) indirip SHA-256 ile doğrular, gerekli 7-Zip çıkarıcısını indirir ve UPBGE'yi kullanıcı hesabına kurar; yönetici izni gerekmez. İlk kurulumda internet bağlantısı gerekir. `blenderplayer.exe` varsa oyun doğrudan açılır; yoksa sahne Blender'da açılır ve oyun penceresi için `P` tuşuna basılır. Kurulum aynı makinede bir kez yapılır; doğrulanmış indirme dosyaları sonraki çalıştırmalar için önbellekte kalır. Elle kurulum için resmi bağlantı: <https://github.com/UPBGE/upbge/releases/tag/v0.50>.
 
 ```powershell
 .\Baslat.bat
